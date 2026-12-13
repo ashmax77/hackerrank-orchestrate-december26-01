@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+code/.env
+code/.env.*
+!code/.env.example
+*.pem
+credentials.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local caches / traces
+code/traces/
+code/.cache/
+.cache/
+*.log
+
+# Challenge local / submission artifacts (AGENTS.md / SUBMISSION.md)
+log.txt
+agent-trace.zip
+chat_transcript.zip
+code.zip
+output.csv
+submission-stage/
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
